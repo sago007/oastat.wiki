@@ -16,14 +16,14 @@ This guide shown how to build the program. It should be noted that the program i
 
 == Download ==
 
-From svn:
+From git:
 {{{
-svn checkout http://oastat.googlecode.com/svn/trunk/ oastat-read-only
+git clone https://code.google.com/p/oastat/ 
 }}}
 
 == Building ==
 {{{
-cd oastat-read-only/src
+cd oastat/src
 make
 }}}
 The result is located in the build
