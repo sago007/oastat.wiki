@@ -1,16 +1,13 @@
-#summary The datamodel
-#labels Featured,Phase-Support
-
-= Introduction =
+## Introduction
 
 This page shows what is in different tables and how they are connected.
 
 
-= Details =
+## Details
 
 
 This image shows the connection between the different tables
-http://files.poulsander.com/~poul19/public_files/oastat_datamodel.png
+![Data model visulaized](http://files.poulsander.com/~poul19/public_files/oastat_datamodel.png)
 
 
 TODO: Add descriptions of tables here
