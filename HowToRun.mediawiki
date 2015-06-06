@@ -1,6 +1,3 @@
-#summary Running oastat with parameters and the like
-#labels HowTo,Phase-Deploy
-
 = Introduction =
 
 Here you will be introduced on how to get data into oastat and how to get the data out again. Oastat can read both from file or pipe and can write output to either an SQL server or an XML file.
